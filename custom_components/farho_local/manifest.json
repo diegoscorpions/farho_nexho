@@ -1,0 +1,11 @@
+{
+  "domain": "farho_local",
+  "name": "Farho Local (UDP)",
+  "codeowners": ["@diegoscorpions"],
+  "config_flow": true,
+  "documentation": "https://github.com/diegoscorpions/farho_nexho",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/diegoscorpions/farho_nexho/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

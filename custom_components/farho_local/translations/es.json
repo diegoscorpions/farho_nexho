@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conectar radiador Farho",
+        "description": "Introduce la dirección local y el identificador de canal del radiador.",
+        "data": {
+          "name": "Nombre",
+          "host": "Dirección IP o nombre de host",
+          "port": "Puerto UDP",
+          "device_id": "Identificador de canal (por ejemplo, 1#1#0#0)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No se recibió respuesta UDP del equipo.",
+      "invalid_response": "El equipo devolvió una respuesta de estado no válida.",
+      "invalid_device_id": "Usa cuatro números separados por #, por ejemplo 1#1#0#0."
+    },
+    "abort": {
+      "already_configured": "Este equipo y canal ya están configurados."
+    }
+  }
+}
